@@ -1,1 +1,8 @@
 Date,HomeTeam,AwayTeam,home_n,away_n,H,D,A,O25,mesafe,sinyal,sinyal_pct,kaynak
+21/11/2026,Man City,Fulham,man city,fulham,1.36,5.25,7.0,1.5,0.02,Home,73.8,fixtures_csv
+21/11/2026,Southampton,Derby,southampton,derby,1.38,5.0,7.5,1.53,0.022,Home,81.6,fixtures_csv
+21/11/2026,Wolves,Charlton,wolves,charlton,1.33,5.5,8.0,1.62,0.1,Home,75.8,fixtures_csv
+21/11/2026,Reading,Bromley,reading,bromley,1.36,4.75,8.0,1.5,0.03,Home,75.2,fixtures_csv
+21/11/2026,Kalamata,AEK,kalamata,aek,8.0,4.75,1.35,1.57,0.01,Away,74.0,fixtures_csv
+21/11/2026,Lazio,Lecce,lazio,lecce,1.36,5.25,8.0,1.57,0.03,Home,75.8,fixtures_csv
+21/11/2026,Parma,Roma,parma,roma,10.0,5.5,1.27,1.53,0.036,Away,70.0,fixtures_csv
